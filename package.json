@@ -1,0 +1,19 @@
+{
+  "name": "playwright-typescript-pom",
+  "version": "1.0.0",
+  "description": "Simple UI test automation with Playwright, TypeScript and Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:chrome": "playwright test --project=chromium",
+    "test:chrome:headed": "playwright test --project=chromium --headed",
+    "test:chrome:headed:tag": "playwright test --project=chromium --headed --grep",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "typescript": "^5.6.0"
+  }
+}
